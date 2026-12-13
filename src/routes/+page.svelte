@@ -1,8 +1,8 @@
 <script lang="ts">
-  import cartoon from "$assets/fkrauthan-cartoon.jpg?enhanced";
-  import Layout from "$lib/components/Layout.svelte";
-  import { homePageGraph } from "$lib/seo/schema";
-  import styles from "$lib/styles/index.module.css";
+  import cartoon from "#assets/fkrauthan-cartoon.jpg?enhanced";
+  import Layout from "#lib/components/Layout.svelte";
+  import { homePageGraph } from "#lib/seo/schema.ts";
+  import styles from "#lib/styles/index.module.css";
 </script>
 
 {#snippet TechnologyListItem(title: string)}

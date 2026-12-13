@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PUBLIC_PLAUSIBLE_ENABLED } from "$env/static/public";
+  import { PUBLIC_PLAUSIBLE_ENABLED } from "$app/env/public";
 
   const enabled = PUBLIC_PLAUSIBLE_ENABLED === "1";
 </script>

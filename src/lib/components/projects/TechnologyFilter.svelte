@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { BaseTechnology } from "$lib/types";
+  import type { BaseTechnology } from "#lib/types.ts";
 
   let {
     technologies,

@@ -1,4 +1,4 @@
-import { loadProjectsPage } from "$lib/projectsPage";
+import { loadProjectsPage } from "#lib/projectsPage.ts";
 
 import type { PageServerLoad } from "./$types";
 

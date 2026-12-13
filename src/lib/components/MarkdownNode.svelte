@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { MarkdownNode } from "$lib/types";
+  import type { MarkdownNode } from "#lib/types.ts";
 
   import Self from "./MarkdownNode.svelte";
 

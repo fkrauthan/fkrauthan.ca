@@ -1,4 +1,4 @@
-import { loadOpensourceData } from "$lib/opensource";
+import { loadOpensourceData } from "#lib/opensource.ts";
 
 import type { PageServerLoad } from "./$types";
 

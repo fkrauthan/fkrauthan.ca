@@ -23,9 +23,9 @@
   },
   "devDependencies": {
     "@iconify-json/ion": "^1.2.8",
-    "@sveltejs/adapter-static": "^3.0.11",
+    "@sveltejs/adapter-static": "^4.0.0",
     "@sveltejs/enhanced-img": "^1.0.1",
-    "@sveltejs/kit": "^2.70.4",
+    "@sveltejs/kit": "^3.0.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.5",
     "@trivago/prettier-plugin-sort-imports": "^7.0.0",
@@ -46,5 +46,10 @@
     "yarn": "please-use-pnpm",
     "npm": "please-use-pnpm"
   },
-  "packageManager": "pnpm@11.18.0"
+  "packageManager": "pnpm@11.18.0",
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*",
+    "#assets/*": "./src/assets/*"
+  }
 }

@@ -1,11 +1,11 @@
 <script lang="ts">
-  import Layout from "$lib/components/Layout.svelte";
-  import MarkdownRenderer from "$lib/components/MarkdownRenderer.svelte";
-  import ProjectLink from "$lib/components/projects/ProjectLink.svelte";
-  import SectionHeader from "$lib/components/resume/SectionHeader.svelte";
-  import { opensourceCollectionGraph } from "$lib/seo/schema";
-  import styles from "$lib/styles/opensource.module.css";
-  import type { MarkdownNode } from "$lib/types";
+  import Layout from "#lib/components/Layout.svelte";
+  import MarkdownRenderer from "#lib/components/MarkdownRenderer.svelte";
+  import ProjectLink from "#lib/components/projects/ProjectLink.svelte";
+  import SectionHeader from "#lib/components/resume/SectionHeader.svelte";
+  import { opensourceCollectionGraph } from "#lib/seo/schema.ts";
+  import styles from "#lib/styles/opensource.module.css";
+  import type { MarkdownNode } from "#lib/types.ts";
   import LogoGithub from "~icons/ion/logo-github";
 
   import type { PageData } from "./$types";

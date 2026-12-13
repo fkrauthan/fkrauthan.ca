@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { MarkdownNode, ProjectLinks } from "$lib/types";
+  import type { MarkdownNode, ProjectLinks } from "#lib/types.ts";
   import GlobeOutline from "~icons/ion/globe-outline";
   import LogoGithub from "~icons/ion/logo-github";
 

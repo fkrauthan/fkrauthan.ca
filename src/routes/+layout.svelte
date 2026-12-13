@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Plausible from "$lib/components/Plausible.svelte";
+  import Plausible from "#lib/components/Plausible.svelte";
   import type { Snippet } from "svelte";
 
   import "../app.css";

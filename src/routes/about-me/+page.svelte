@@ -1,16 +1,16 @@
 <script lang="ts">
-  import profilePicture from "$assets/fkrauthan.jpg?enhanced";
-  import { EDUCATION, LANGUAGES, PROFILE, SKILL_GROUPS, SOCIAL_LINKS } from "$assets/profile";
-  import ActivePill from "$lib/components/ActivePill.svelte";
-  import Layout from "$lib/components/Layout.svelte";
-  import SectionHeader from "$lib/components/resume/SectionHeader.svelte";
-  import SkillList from "$lib/components/resume/SkillList.svelte";
-  import SkillListItem from "$lib/components/resume/SkillListItem.svelte";
-  import SidebarEntry from "$lib/components/resume/sidebar/SidebarEntry.svelte";
-  import SidebarLinkEntry from "$lib/components/resume/sidebar/SidebarLinkEntry.svelte";
-  import SidebarSection from "$lib/components/resume/sidebar/SidebarSection.svelte";
-  import WorkEntry from "$lib/components/resume/work/WorkEntry.svelte";
-  import { aboutMeGraph } from "$lib/seo/schema";
+  import profilePicture from "#assets/fkrauthan.jpg?enhanced";
+  import { EDUCATION, LANGUAGES, PROFILE, SKILL_GROUPS, SOCIAL_LINKS } from "#assets/profile.ts";
+  import ActivePill from "#lib/components/ActivePill.svelte";
+  import Layout from "#lib/components/Layout.svelte";
+  import SectionHeader from "#lib/components/resume/SectionHeader.svelte";
+  import SkillList from "#lib/components/resume/SkillList.svelte";
+  import SkillListItem from "#lib/components/resume/SkillListItem.svelte";
+  import SidebarEntry from "#lib/components/resume/sidebar/SidebarEntry.svelte";
+  import SidebarLinkEntry from "#lib/components/resume/sidebar/SidebarLinkEntry.svelte";
+  import SidebarSection from "#lib/components/resume/sidebar/SidebarSection.svelte";
+  import WorkEntry from "#lib/components/resume/work/WorkEntry.svelte";
+  import { aboutMeGraph } from "#lib/seo/schema.ts";
   import type { Component } from "svelte";
   import HomeOutline from "~icons/ion/home-outline";
   import LogoGithub from "~icons/ion/logo-github";

@@ -1,11 +1,11 @@
 <script lang="ts">
+  import Layout from "#lib/components/Layout.svelte";
+  import ProjectTile from "#lib/components/projects/ProjectTile.svelte";
+  import TechnologyFilter from "#lib/components/projects/TechnologyFilter.svelte";
+  import SectionHeader from "#lib/components/resume/SectionHeader.svelte";
+  import { projectsCollectionGraph } from "#lib/seo/schema.ts";
+  import type { BaseTechnology, ProjectTileData } from "#lib/types.ts";
   import { page } from "$app/state";
-  import Layout from "$lib/components/Layout.svelte";
-  import ProjectTile from "$lib/components/projects/ProjectTile.svelte";
-  import TechnologyFilter from "$lib/components/projects/TechnologyFilter.svelte";
-  import SectionHeader from "$lib/components/resume/SectionHeader.svelte";
-  import { projectsCollectionGraph } from "$lib/seo/schema";
-  import type { BaseTechnology, ProjectTileData } from "$lib/types";
 
   let {
     activeTechnology,

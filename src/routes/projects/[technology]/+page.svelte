@@ -1,5 +1,5 @@
 <script lang="ts">
-  import ProjectsView from "$lib/components/projects/ProjectsView.svelte";
+  import ProjectsView from "#lib/components/projects/ProjectsView.svelte";
 
   import type { PageData } from "./$types";
 

@@ -1,5 +1,5 @@
-import { loadProjectsData } from "$lib/projects";
-import { loadProjectsPage } from "$lib/projectsPage";
+import { loadProjectsData } from "#lib/projects.ts";
+import { loadProjectsPage } from "#lib/projectsPage.ts";
 
 import type { EntryGenerator, PageServerLoad } from "./$types";
 

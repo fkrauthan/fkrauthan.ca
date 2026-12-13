@@ -1,4 +1,4 @@
-import { deriveCurrentPosition, loadResumeData } from "$lib/resume";
+import { deriveCurrentPosition, loadResumeData } from "#lib/resume.ts";
 
 import type { PageServerLoad } from "./$types";
 

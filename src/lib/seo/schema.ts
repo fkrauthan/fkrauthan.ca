@@ -4,9 +4,9 @@
 // change to a skill, job title or project updates both the markup and the
 // structured data. The full `Person` node is emitted on `/about-me` only — every
 // other page references it by its stable `@id`.
-import cartoonImage from "$assets/fkrauthan-cartoon.jpg";
-import profileImage from "$assets/fkrauthan.jpg";
-import { EDUCATION, LANGUAGES, PROFILE, SKILL_GROUPS, SOCIAL_LINKS } from "$assets/profile";
+import cartoonImage from "#assets/fkrauthan-cartoon.jpg";
+import profileImage from "#assets/fkrauthan.jpg";
+import { EDUCATION, LANGUAGES, PROFILE, SKILL_GROUPS, SOCIAL_LINKS } from "#assets/profile.ts";
 
 import type { CurrentPosition, MarkdownNode, OpensourceProject, ProjectTileData } from "../types";
 
