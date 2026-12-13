@@ -42,8 +42,9 @@
         </h3>
         <small>
           {#each [baseTechnology, ...technologies] as technology, index}
-            <span
-              >{#if index > 0}{", "}{/if}{technology}</span>
+            <span>
+              {#if index > 0}{", "}{/if}{technology}
+            </span>
           {/each}
         </small>
       </div>

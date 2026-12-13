@@ -24,11 +24,11 @@
   "devDependencies": {
     "@iconify-json/ion": "^1.2.8",
     "@sveltejs/adapter-static": "^3.0.11",
-    "@sveltejs/enhanced-img": "^0.11.0",
+    "@sveltejs/enhanced-img": "^1.0.1",
     "@sveltejs/kit": "^2.70.4",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.5",
-    "@trivago/prettier-plugin-sort-imports": "^6.1.2",
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/node": "^26.6.12",
     "gray-matter": "^4.0.3",
     "prettier": "^3.10.2",
@@ -37,7 +37,7 @@
     "svelte": "^5.60.2",
     "svelte-check": "^4.8.0",
     "typescript": "^6.0.3",
-    "unplugin-icons": "^23.0.1",
+    "unplugin-icons": "^24.0.1",
     "vite": "^8.4.2"
   },
   "engines": {

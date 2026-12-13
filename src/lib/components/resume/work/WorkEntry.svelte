@@ -35,8 +35,9 @@
   <h3>
     {company}
     {#if website}
-      <a href={website} target="_blank" rel="noreferrer nofollow" title={`${company} Website`}
-        ><ThemedIcon component={EarthOutline} width="18px" height="18px" style="display: inline;" /></a>
+      <a href={website} target="_blank" rel="noreferrer nofollow" title={`${company} Website`}>
+        <ThemedIcon component={EarthOutline} width="18px" height="18px" style="display: inline;" />
+      </a>
     {/if}
     <DaysWorked days={daysWorked} {isCurrent} />
   </h3>
