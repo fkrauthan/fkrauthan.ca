@@ -52,7 +52,9 @@ export async function loadResumeData(): Promise<ResumeData> {
       pre[pre.length - 1].roles.push({
         position: cur.position,
         location: cur.location,
-        ...(((details[cur.name] || {})[cur.position] as { technologies?: string[] }) || {}),
+        ...((details[cur.name] || {})[cur.position] as {
+          technologies?: string[];
+        }),
 
         summary: cur.summary || null,
 

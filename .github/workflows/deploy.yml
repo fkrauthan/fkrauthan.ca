@@ -25,11 +25,8 @@ jobs:
         with:
           cache: true
 
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
       - name: Build site
-        run: pnpm build
+        run: vp build
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
