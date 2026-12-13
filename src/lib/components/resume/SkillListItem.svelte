@@ -2,4 +2,4 @@
   let { title }: { title: string } = $props();
 </script>
 
-<span class="rounded-xl bg-gray-300 dark:bg-gray-800 px-3 whitespace-nowrap mx-0.5 text-xs py-1">{title}</span>{" "}
+<span class="mx-0.5 rounded-xl bg-gray-300 px-3 py-1 text-xs whitespace-nowrap dark:bg-gray-800">{title}</span>{" "}

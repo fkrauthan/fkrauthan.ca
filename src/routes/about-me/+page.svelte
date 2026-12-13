@@ -1,16 +1,4 @@
 <script lang="ts">
-  import profilePicture from "#assets/fkrauthan.jpg?enhanced";
-  import { EDUCATION, LANGUAGES, PROFILE, SKILL_GROUPS, SOCIAL_LINKS } from "#assets/profile.ts";
-  import ActivePill from "#lib/components/ActivePill.svelte";
-  import Layout from "#lib/components/Layout.svelte";
-  import SectionHeader from "#lib/components/resume/SectionHeader.svelte";
-  import SkillList from "#lib/components/resume/SkillList.svelte";
-  import SkillListItem from "#lib/components/resume/SkillListItem.svelte";
-  import SidebarEntry from "#lib/components/resume/sidebar/SidebarEntry.svelte";
-  import SidebarLinkEntry from "#lib/components/resume/sidebar/SidebarLinkEntry.svelte";
-  import SidebarSection from "#lib/components/resume/sidebar/SidebarSection.svelte";
-  import WorkEntry from "#lib/components/resume/work/WorkEntry.svelte";
-  import { aboutMeGraph } from "#lib/seo/schema.ts";
   import type { Component } from "svelte";
   import HomeOutline from "~icons/ion/home-outline";
   import LogoGithub from "~icons/ion/logo-github";
@@ -19,6 +7,19 @@
   import LogoStackoverflow from "~icons/ion/logo-stackoverflow";
   import LogoXing from "~icons/ion/logo-xing";
   import MailOutline from "~icons/ion/mail-outline";
+
+  import profilePicture from "#assets/fkrauthan.jpg?enhanced";
+  import { EDUCATION, LANGUAGES, PROFILE, SKILL_GROUPS, SOCIAL_LINKS } from "#assets/profile.ts";
+  import ActivePill from "#lib/components/ActivePill.svelte";
+  import Layout from "#lib/components/Layout.svelte";
+  import SectionHeader from "#lib/components/resume/SectionHeader.svelte";
+  import SidebarEntry from "#lib/components/resume/sidebar/SidebarEntry.svelte";
+  import SidebarLinkEntry from "#lib/components/resume/sidebar/SidebarLinkEntry.svelte";
+  import SidebarSection from "#lib/components/resume/sidebar/SidebarSection.svelte";
+  import SkillList from "#lib/components/resume/SkillList.svelte";
+  import SkillListItem from "#lib/components/resume/SkillListItem.svelte";
+  import WorkEntry from "#lib/components/resume/work/WorkEntry.svelte";
+  import { aboutMeGraph } from "#lib/seo/schema.ts";
 
   import type { PageData } from "./$types";
 
@@ -72,17 +73,19 @@
 {#snippet Sidebar(label: string)}
   <div
     id="sidebar"
-    class="w-full md:max-w-md p-8 bg-linear-to-b from-yellow-400 dark:from-yellow-800 dark:via-pink-800 dark:to-purple-700 via-pink-900 to-purple-50">
-    <div class="px-2 mb-12">
-      <div class="w-48 mx-auto mb-2">
+    class="w-full bg-linear-to-b from-yellow-400 via-pink-900 to-purple-50 p-8 md:max-w-md dark:from-yellow-800 dark:via-pink-800 dark:to-purple-700"
+  >
+    <div class="mb-12 px-2">
+      <div class="mx-auto mb-2 w-48">
         <enhanced:img
           src={profilePicture}
           alt="Profile Picture"
-          class="rounded-full w-48 mx-auto mb-2"
-          loading="lazy" />
+          class="mx-auto mb-2 w-48 rounded-full"
+          loading="lazy"
+        />
       </div>
 
-      <h1 class="text-center text-3xl font-semibold mb-2">{PROFILE.name}</h1>
+      <h1 class="mb-2 text-center text-3xl font-semibold">{PROFILE.name}</h1>
       <h2 class="text-center text-xl font-light">{label || "Fullstack Developer"}</h2>
     </div>
 
@@ -191,8 +194,9 @@
 <Layout
   pageTitle="About me"
   pageDescription="Learn more about Florian Krauthan, including but not limited to background, skills and interests"
-  jsonLd={aboutMeGraph(data.currentPosition)}>
-  <div class="flex flex-col md:flex-row-reverse md:m-12 md:my-8 shadow-2xl">
+  jsonLd={aboutMeGraph(data.currentPosition)}
+>
+  <div class="flex flex-col shadow-2xl md:m-12 md:my-8 md:flex-row-reverse">
     {@render Sidebar(data.label)}
     {@render MainSection(data.work, data.volunteer)}
   </div>

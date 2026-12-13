@@ -4,7 +4,7 @@
   let { title, children }: { title: string; children?: Snippet } = $props();
 </script>
 
-<div class="font-light text-lg px-2 mb-12">
-  <h2 class="text-xl font-semibold mb-4">{title}</h2>
+<div class="mb-12 px-2 text-lg font-light">
+  <h2 class="mb-4 text-xl font-semibold">{title}</h2>
   {@render children?.()}
 </div>

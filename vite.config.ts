@@ -4,10 +4,26 @@ import { sveltekit } from "@sveltejs/kit/vite";
 import { vitePreprocess } from "@sveltejs/vite-plugin-svelte";
 import tailwindcss from "@tailwindcss/vite";
 import Icons from "unplugin-icons/vite";
-import { defineConfig } from "vite";
+import { defineConfig, lazyPlugins } from "vite-plus";
 
 export default defineConfig({
-  plugins: [
+  staged: {
+    "*": "vp check --fix",
+  },
+  fmt: {
+    printWidth: 120,
+
+    sortImports: true,
+    sortTailwindcss: true,
+
+    svelte: true,
+  },
+  lint: {
+    jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
+    rules: { "vite-plus/prefer-vite-plus-imports": "error" },
+    options: { typeAware: true, typeCheck: true },
+  },
+  plugins: lazyPlugins(() => [
     enhancedImages(),
     tailwindcss(),
     sveltekit({
@@ -21,5 +37,5 @@ export default defineConfig({
       }),
     }),
     Icons({ compiler: "svelte" }),
-  ],
+  ]),
 });

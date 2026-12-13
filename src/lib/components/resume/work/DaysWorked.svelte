@@ -22,7 +22,7 @@
   const mos = $derived(parts.numMonths === 1 ? "mo" : "mos");
 </script>
 
-<span class="text-gray-700 dark:text-gray-400 pl-3 text-sm">
+<span class="pl-3 text-sm text-gray-700 dark:text-gray-400">
   {#if isCurrent && !client}current{/if}{#if !isCurrent || client}{#if parts.numYears > 0}{`${parts.numYears} ${yrs}`}{/if}
     {#if parts.numMonths > 0}{`${parts.numMonths} ${mos}`}{/if}{/if}
 </span>

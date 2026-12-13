@@ -1,6 +1,7 @@
 import { promises as fs } from "fs";
-import matter from "gray-matter";
 import path from "path";
+
+import matter from "gray-matter";
 
 import { parseMarkdown } from "./markdown";
 import type { OpensourceData, OpensourceProject } from "./types";

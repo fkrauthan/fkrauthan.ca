@@ -1,7 +1,8 @@
 <script lang="ts">
-  import { themeStore } from "#lib/theme.svelte.ts";
   import { onMount } from "svelte";
   import type { Component } from "svelte";
+
+  import { themeStore } from "#lib/theme.svelte.ts";
 
   let {
     component: Icon,

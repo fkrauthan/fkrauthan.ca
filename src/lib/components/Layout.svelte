@@ -1,7 +1,8 @@
 <script lang="ts">
-  import { SITE_URL } from "#lib/seo/schema.ts";
   import { page } from "$app/state";
   import type { Snippet } from "svelte";
+
+  import { SITE_URL } from "#lib/seo/schema.ts";
 
   import BuyACoffee from "./BuyACoffee.svelte";
   import Header from "./Header.svelte";

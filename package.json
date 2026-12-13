@@ -1,19 +1,26 @@
 {
   "name": "fkrauthan.ca",
   "version": "1.0.0",
-  "description": "The fkrauthan.ca website",
-  "main": "NONE",
-  "author": "Florian Krauthan <mail@fkrauthan.de>",
-  "license": "NONE",
   "private": true,
+  "description": "The fkrauthan.ca website",
+  "license": "NONE",
+  "author": "Florian Krauthan <mail@fkrauthan.de>",
   "type": "module",
+  "main": "NONE",
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*",
+    "#assets/*": "./src/assets/*"
+  },
   "scripts": {
-    "dev": "vite dev",
-    "build": "vite build",
-    "preview": "vite preview",
+    "dev": "vp dev",
+    "build": "vp build",
+    "preview": "vp preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "serve": "serve ./out",
-    "prettier": "prettier --write ."
+    "lint": "vp lint",
+    "format": "vp fmt",
+    "prepare": "vp config"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",
@@ -38,18 +45,14 @@
     "svelte-check": "^4.8.0",
     "typescript": "^6.0.3",
     "unplugin-icons": "^24.0.1",
-    "vite": "^8.4.2"
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
   },
   "engines": {
-    "node": ">=24.0.0",
-    "pnpm": ">=10.0.0",
-    "yarn": "please-use-pnpm",
-    "npm": "please-use-pnpm"
+    "node": ">=26.0.0",
+    "npm": "please-use-pnpm",
+    "pnpm": ">=11.0.0",
+    "yarn": "please-use-pnpm"
   },
-  "packageManager": "pnpm@11.18.0",
-  "imports": {
-    "#lib": "./src/lib/index.js",
-    "#lib/*": "./src/lib/*",
-    "#assets/*": "./src/assets/*"
-  }
+  "packageManager": "pnpm@11.18.0"
 }

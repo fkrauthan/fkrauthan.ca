@@ -50,7 +50,8 @@
   </strong>
 {:else if node.type === "blockquote"}
   <blockquote
-    class="my-6 p-4 italic border-l-4 bg-gray-100 dark:bg-zinc-800 text-gray-600 dark:text-gray-300 border-gray-500 quote">
+    class="quote my-6 border-l-4 border-gray-500 bg-gray-100 p-4 text-gray-600 italic dark:bg-zinc-800 dark:text-gray-300"
+  >
     {#each children as child}<Self node={child} />{/each}
   </blockquote>
 {:else if node.type === "list"}
@@ -59,11 +60,11 @@
   </ul>
 {:else if node.type === "link"}
   {#if node.url?.startsWith("/")}
-    <a href={node.url} class="hover:text-gray-400 font-normal">
+    <a href={node.url} class="font-normal hover:text-gray-400">
       {#each children as child}<Self node={child} />{/each}
     </a>
   {:else}
-    <a href={node.url} target="_blank" rel="noreferrer" class="hover:text-gray-400 font-normal">
+    <a href={node.url} target="_blank" rel="noreferrer" class="font-normal hover:text-gray-400">
       {#each children as child}<Self node={child} />{/each}
     </a>
   {/if}

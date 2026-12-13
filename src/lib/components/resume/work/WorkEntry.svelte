@@ -1,7 +1,8 @@
 <script lang="ts">
+  import EarthOutline from "~icons/ion/earth-outline";
+
   import { calculateDaysWorked } from "#lib/dateUtils.ts";
   import type { ResumeRole } from "#lib/types.ts";
-  import EarthOutline from "~icons/ion/earth-outline";
 
   import ThemedIcon from "../../ThemedIcon.svelte";
   import DaysWorked from "./DaysWorked.svelte";

@@ -1,11 +1,12 @@
 <script lang="ts">
+  import { page } from "$app/state";
+
   import Layout from "#lib/components/Layout.svelte";
   import ProjectTile from "#lib/components/projects/ProjectTile.svelte";
   import TechnologyFilter from "#lib/components/projects/TechnologyFilter.svelte";
   import SectionHeader from "#lib/components/resume/SectionHeader.svelte";
   import { projectsCollectionGraph } from "#lib/seo/schema.ts";
   import type { BaseTechnology, ProjectTileData } from "#lib/types.ts";
-  import { page } from "$app/state";
 
   let {
     activeTechnology,
@@ -74,29 +75,32 @@
       description: getPageDescription(activeTechnology, technologies),
       breadcrumb: getBreadcrumb(activeTechnology, technologies, page.url.pathname),
       projects,
-    })
+    }),
   );
 </script>
 
 <Layout
   pageTitle={getPageTitle(activeTechnology, technologies)}
   pageDescription={getPageDescription(activeTechnology, technologies)}
-  {jsonLd}>
-  <div class="flex flex-col md:m-12 md:my-8 shadow-2xl">
+  {jsonLd}
+>
+  <div class="flex flex-col shadow-2xl md:m-12 md:my-8">
     <div class="content w-full p-6 sm:p-12">
       <div class="prose dark:prose-invert">
         <SectionHeader title="Projects" />
       </div>
 
       <blockquote
-        class="my-6 p-4 italic border-l-4 bg-gray-100 dark:bg-zinc-800 text-gray-600 dark:text-gray-300 border-gray-500 quote">
+        class="quote my-6 border-l-4 border-gray-500 bg-gray-100 p-4 text-gray-600 italic dark:bg-zinc-800 dark:text-gray-300"
+      >
         <p>
           All projects listed below are hobby projects only. To see some of my freelance work please head over to{" "}
           <a
             href="https://cogindo.net"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-300">
+            class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-300"
+          >
             cogindo.net
           </a>
           .
@@ -107,7 +111,7 @@
         <TechnologyFilter {technologies} {activeTechnology} />
       </div>
 
-      <div class="grid gap-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
         {#each projects as { slug, markdown_summary, meta: { title, development_start, in_active_development, technology_base, technologies, links } } (slug)}
           <ProjectTile
             {title}
@@ -116,7 +120,8 @@
             isActive={in_active_development}
             {technologies}
             baseTechnology={technology_base}
-            {links} />
+            {links}
+          />
         {/each}
       </div>
     </div>

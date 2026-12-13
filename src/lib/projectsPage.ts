@@ -22,7 +22,7 @@ export async function loadProjectsPage(technology?: string): Promise<ProjectsPag
           technologies,
           links,
         },
-      })
+      }),
     ),
 
     activeTechnology: technology || "",

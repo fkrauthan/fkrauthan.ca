@@ -1,6 +1,7 @@
 import { promises as fs } from "fs";
-import matter from "gray-matter";
 import path from "path";
+
+import matter from "gray-matter";
 
 import { parseMarkdown } from "./markdown";
 import type { MarkdownNode, Project, ProjectsData } from "./types";
@@ -92,7 +93,7 @@ export async function loadProjectsData(base_technology_slug: string | null = nul
           !base_technology_slug ||
           base_technology_slug === technology_slug ||
           (base_technology_slug === "active" && in_active_development) ||
-          (base_technology_slug === "past" && !in_active_development)
+          (base_technology_slug === "past" && !in_active_development),
       )
       .sort(sort_projects),
   };

@@ -6,7 +6,7 @@
   let { IconComponent, children }: { IconComponent: Component; children?: Snippet } = $props();
 </script>
 
-<div class="flex items-center my-3">
-  <ThemedIcon component={IconComponent} class="w-6 mr-4" />
+<div class="my-3 flex items-center">
+  <ThemedIcon component={IconComponent} class="mr-4 w-6" />
   {@render children?.()}
 </div>
