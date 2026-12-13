@@ -1,5 +1,5 @@
 # Build static site
-FROM node:24-alpine AS builder
+FROM node:26-alpine AS builder
 WORKDIR /app
 
 RUN apk add --no-cache gzip brotli
