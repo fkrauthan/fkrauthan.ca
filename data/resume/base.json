@@ -51,7 +51,7 @@
       "startDate": "2015-02-28",
       "endDate": "",
       "highlights": [],
-      "summary": "Building custom software to full fill the customers needs. Some projects include:  Prototype of a mobile game to teach science and a sailing school management software.",
+      "summary": "Building custom software to fulfill customers' needs. Past projects include a prototype mobile game for teaching science and sailing school management software.",
       "url": "",
       "location": "Vancouver, Canada"
     },
@@ -61,7 +61,7 @@
       "startDate": "2023-02-28",
       "endDate": "2024-07-31",
       "highlights": [],
-      "summary": "Leading two teams responsible for all client-facing systems (ERPs as well as internal/external tools). Developing and implementing development and QA best practices as well as doing continued architecture reviews.",
+      "summary": "Leading two teams responsible for all client-facing systems (ERPs as well as internal and external tools). Developing and implementing engineering and QA best practices, and conducting ongoing architecture reviews.",
       "url": "https://www.linkedin.com/company/fispan/",
       "location": "Vancouver, British Columbia, Canada"
     },
@@ -71,7 +71,7 @@
       "startDate": "2019-05-31",
       "endDate": "2023-02-28",
       "highlights": [],
-      "summary": "Leading a team of five developers, one QA and one Coop in a SCRUM setup to deliver quality enhancements to our existing ERP's as well as integrating brand new ERP's into the FISPAN platform.",
+      "summary": "Leading a team of five developers, one QA, and one co-op in a Scrum setup to deliver quality enhancements to our existing ERPs and integrate brand-new ERPs into the FISPAN platform.",
       "url": "https://www.linkedin.com/company/fispan/",
       "location": "Vancouver, Canada"
     },
@@ -81,7 +81,7 @@
       "startDate": "2017-11-30",
       "endDate": "2019-05-31",
       "highlights": [],
-      "summary": "Creating the very first iteration of the Netsuite and Intacct extension. In addition to that building and designing the internal sync engine that powers a lot of FISPAN's magic.",
+      "summary": "Created the very first iteration of the NetSuite and Intacct extensions, and designed and built the internal sync engine that powers much of FISPAN's magic.",
       "url": "https://www.linkedin.com/company/fispan/",
       "location": "Vancouver, Canada"
     },
@@ -91,7 +91,7 @@
       "startDate": "2017-04-30",
       "endDate": "2017-11-30",
       "highlights": [],
-      "summary": "Developed on the Go99 App. An application that allows independent truck drivers to bid on posted jobs instead of having to go through am external (and often expensive) third party broker. Worked primarily on the backend and help get the idea of the ground.",
+      "summary": "Worked on the Go99 app, an application that allows independent truck drivers to bid on posted jobs instead of going through an external (and often expensive) third-party broker. Focused primarily on the backend and helped get the idea off the ground.",
       "url": "",
       "location": "North Vancouver, Canada"
     },
@@ -101,7 +101,7 @@
       "startDate": "2015-12-31",
       "endDate": "2017-03-31",
       "highlights": [],
-      "summary": "Leading a team of four developers and one QA. As a SCRUM team we migrated successful the client portal from an old JSP UI to a brand new re-designed JSF based design as well as developed a developer portal to allow interested developers to easily explore and test the Hyperwallet API's.",
+      "summary": "Led a team of four developers and one QA. As a Scrum team, we successfully migrated the client portal from an old JSP UI to a redesigned JSF-based UI and built a developer portal so interested developers could easily explore and test the Hyperwallet APIs.",
       "url": "https://www.linkedin.com/company/hyperwallet/",
       "location": "Vancouver, Canada"
     },
@@ -111,7 +111,7 @@
       "startDate": "2012-10-31",
       "endDate": "2015-12-31",
       "highlights": [],
-      "summary": "Responsible for the mobile apps (native android and iOS) which included building a system to easily brand and deploy them. As well as creating the payout web user interface that allows end customers to select how they get paid. The last big challenge in this role was creating a embeddable widget to enter bank account information which supports bank accounts world wide including their unique validation rules.",
+      "summary": "Responsible for the mobile apps (native Android and iOS), including building a system to easily brand and deploy them, as well as creating the payout web user interface that allows end customers to choose how they get paid. The last major challenge in this role was creating an embeddable widget for entering bank account information that supports bank accounts worldwide along with their unique validation rules.",
       "url": "https://www.linkedin.com/company/hyperwallet/",
       "location": "Vancouver, Canada"
     },
@@ -121,7 +121,7 @@
       "startDate": "2008-12-31",
       "endDate": "2015-02-28",
       "highlights": [],
-      "summary": "Build various custom applications for customers around Munich. A couple of examples: A callcenter billing tool, a local yellow pages application and a movie crowdfunding portal.",
+      "summary": "Built various custom applications for customers around Munich, including a call center billing tool, a local yellow pages application, and a movie crowdfunding portal.",
       "url": "",
       "location": "Munich, Germany and Vancouver, Canada"
     },
@@ -131,7 +131,7 @@
       "startDate": "2012-07-31",
       "endDate": "2012-08-31",
       "highlights": [],
-      "summary": "PhotoManager Development (a web photo album) for GMX, WEB.DE and 1&1",
+      "summary": "PhotoManager development (a web photo album) for GMX, WEB.DE, and 1&1.",
       "url": "https://www.linkedin.com/company/ionos/",
       "location": "Munich, Germany"
     },
@@ -141,7 +141,7 @@
       "startDate": "2009-08-31",
       "endDate": "2012-07-31",
       "highlights": [],
-      "summary": "Apprentice as an IT Specialist for Application Development. As part of the apprenticeship I've worked in software development, DevOps as well as product management.",
+      "summary": "Apprentice as an IT Specialist for Application Development. As part of the apprenticeship, I worked in software development, DevOps, and product management.",
       "url": "https://www.linkedin.com/company/ionos/",
       "location": "Munich, Germany"
     }
@@ -161,7 +161,7 @@
       "position": "Rescue Volunteer",
       "startDate": "2016-04-30",
       "endDate": "",
-      "summary": "Every year Jericho Rescue volunteers help over 200 mariners in peril. Beyond on-water support the team also provides a free safety seminar to anyone interested in attending.",
+      "summary": "Every year, Jericho Rescue volunteers help over 200 mariners in peril. Beyond on-water support, the team also provides a free safety seminar to anyone interested in attending.",
       "highlights": [],
       "url": ""
     },
@@ -170,7 +170,7 @@
       "position": "Mentor",
       "startDate": "2015-10-31",
       "endDate": "2017-01-31",
-      "summary": "Coding for kids (KCJ) is a non profit organisation dedicated to helping kids learn how to code by supporting teachers, educators, parents, volunteers and communities.",
+      "summary": "Kids Code Jeunesse (KCJ) is a non-profit organization dedicated to helping kids learn how to code by supporting teachers, educators, parents, volunteers, and communities.",
       "highlights": [],
       "url": ""
     },
@@ -188,7 +188,7 @@
       "position": "Youth Group Leader",
       "startDate": "",
       "endDate": "2012-06-30",
-      "summary": "The orchestra's mission is to give people easy access to learn an instrument and participate in an locally well known orchestra. In addition to that they organize activities like going to an movie studio, learn to cook and many more to keep the youth engaged.",
+      "summary": "The orchestra's mission is to give people easy access to learn an instrument and participate in a locally well-known orchestra. In addition, they organize activities such as visiting a movie studio, learning to cook, and more to keep the youth engaged.",
       "highlights": [],
       "url": ""
     }

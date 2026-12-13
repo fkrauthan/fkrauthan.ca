@@ -4,13 +4,13 @@ development_start: "2009-06-28"
 in_active_development: no
 technology_base: PHP
 technologies:
-  - Wordpress
-  - Geshi
-  - Mpdf
+  - WordPress
+  - GeSHi
+  - mPDF
 links:
   website: https://wordpress.org/plugins/wp-mpdf/
   github: https://github.com/fkrauthan/wp-mpdf
 ---
 
-A small Wordpress plugin that can generate PDF's of posts and pages
-based on simple html templates.
+A small WordPress plugin that generates PDFs of posts and pages
+using simple HTML templates.

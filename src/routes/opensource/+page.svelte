@@ -18,7 +18,7 @@
     opensourceCollectionGraph({
       name: "Open-source | Florian Krauthan",
       description:
-        "An assortment of Opensource contributions made by Florian Krauthan to improve and fix cool opensource apps and libraries.",
+        "An assortment of open-source contributions made by Florian Krauthan to improve and fix open-source apps and libraries.",
       projects: data.projects,
     }),
   );
@@ -65,7 +65,7 @@
 
 <Layout
   pageTitle="Open-source"
-  pageDescription="An assortment of Opensource contributions made by Florian Krauthan to improve and fix cool opensource apps and libraries."
+  pageDescription="An assortment of open-source contributions made by Florian Krauthan to improve and fix open-source apps and libraries."
   {jsonLd}
 >
   <div class="flex flex-col shadow-2xl md:m-12 md:my-8">
@@ -77,7 +77,7 @@
       <blockquote
         class="quote my-6 border-l-4 border-gray-500 bg-gray-100 p-4 text-gray-600 italic dark:bg-zinc-800 dark:text-gray-300"
       >
-        <p>The following page lists a couple of my open-source contributions over the years.</p>
+        <p>This page lists some of my open-source contributions over the years.</p>
       </blockquote>
 
       <div class="mb-10">

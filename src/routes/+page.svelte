@@ -62,7 +62,7 @@
 
 <Layout
   pageTitle="Welcome"
-  pageDescription="Florian Krauthan, a Vancouver based software developer, who loves to eat, breathe and sleep technology to make the world a better place."
+  pageDescription="Florian Krauthan, a Vancouver-based software developer who loves to eat, breathe, and sleep technology to make the world a better place."
   jsonLd={homePageGraph()}
   {headerContent}
   headerClassName={styles.header}

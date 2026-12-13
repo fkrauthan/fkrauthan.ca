@@ -49,7 +49,7 @@
 {#snippet HobbiesSection(sidebar: boolean)}
   {@const ulClassName = sidebar ? "pl-6" : ""}
   <ul>
-    <li>Flying single engine planes</li>
+    <li>Flying single-engine planes</li>
     <li>Biking</li>
     <li>Sailing</li>
     <li>Windsurfing</li>
@@ -86,7 +86,7 @@
       </div>
 
       <h1 class="mb-2 text-center text-3xl font-semibold">{PROFILE.name}</h1>
-      <h2 class="text-center text-xl font-light">{label || "Fullstack Developer"}</h2>
+      <h2 class="text-center text-xl font-light">{label || "Full-Stack Developer"}</h2>
     </div>
 
     <SidebarSection title="Contact">
@@ -143,14 +143,14 @@
       <SectionHeader title="Profile" />
 
       <p>
-        I&apos;m a self-taught developer focusing on making the payment world a better place. I&apos;m experienced in
-        frontend frameworks like React as well as backend frameworks like ktor and Spring Boot. Working both on
-        frontends, backends as well as mobile apps I can truly say I am a developer that lives and breathes the full
-        development lifecycle.
+        I&apos;m a self-taught engineer and Software Engineering Manager at Warner Music Group, where I lead teams
+        building scalable systems for the digital supply chain. Even in a leadership role, I remain deeply
+        hands-on—working across frontends, backends, infrastructure, and personal projects in TypeScript, Python, Rust,
+        and Kotlin/Java.
       </p>
       <p>
-        I am highly motivated in expanding my horizons day by day for better performance, user experience and cool new
-        technologies.
+        I&apos;m passionate about clean architecture, great developer and user experiences, and continuously exploring
+        new technologies to build useful tools and solve real-world problems.
       </p>
     </div>
     <hr class="mt-8 mb-12" />
@@ -165,7 +165,7 @@
     <hr class="mt-8 mb-12" />
 
     <div id="projects" class="prose dark:prose-invert">
-      <SectionHeader title="Volunteer work" />
+      <SectionHeader title="Volunteer Work" />
       <div class="mb-16">
         <ul>
           {#each volunteer as { organization, position, summary, isCurrent }}
@@ -192,8 +192,8 @@
 {/snippet}
 
 <Layout
-  pageTitle="About me"
-  pageDescription="Learn more about Florian Krauthan, including but not limited to background, skills and interests"
+  pageTitle="About Me"
+  pageDescription="Learn more about Florian Krauthan, including his background, skills, and interests."
   jsonLd={aboutMeGraph(data.currentPosition)}
 >
   <div class="flex flex-col shadow-2xl md:m-12 md:my-8 md:flex-row-reverse">

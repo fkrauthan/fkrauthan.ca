@@ -2,7 +2,7 @@
 title: Flying Club Booking
 development_start: "2023-03-03"
 in_active_development: no
-technology_base: Javascript
+technology_base: JavaScript
 technologies:
   - SvelteKit
   - Bootstrap 5
@@ -11,6 +11,6 @@ technologies:
   - iCal
 ---
 
-A prototype for a rewrite of my local flying clubs booking website using modern technologies to
-make booking planes easier, faster and more comfortable. It includes a booking grid, management
-of members and planes, and management of plane maintenance.
+A prototype rewrite of my local flying club's booking website using modern technologies to
+make booking aircraft easier, faster, and more convenient. It includes a booking grid
+along with member, aircraft, and maintenance management.

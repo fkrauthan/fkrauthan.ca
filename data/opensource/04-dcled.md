@@ -7,7 +7,7 @@ technologies:
   - CMake
 ---
 
-A userland driver for Dream Cheeky (Dream Link?) USB LED Message Board
+A userland driver for Dream Cheeky (Dream Link?) USB LED Message Board.
 
-> - Converted the build system from make to cmake
+> - Converted the build system from Make to CMake
 > - Converted USB library from `LibHid` to `LibHIDAPI`

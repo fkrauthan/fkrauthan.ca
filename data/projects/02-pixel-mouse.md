@@ -9,9 +9,9 @@ technologies:
   - OpenAL
   - Sockets
 team:
-  - Florian Krauthan (Programming, Game concept)
-  - Timma (Graphic, Music)
+  - Florian Krauthan (Programming, Game Concept)
+  - Timma (Graphics, Music)
 ---
 
-A small reaction based game where the player has to collect coins and at
-the same time avoid the bad coins.
+A small reaction-based game where the player collects coins while
+avoiding bad ones.

@@ -11,5 +11,5 @@ links:
   website: https://play.google.com/store/apps/details?id=net.cogindo.coastalnavcalc
 ---
 
-A nautical course calculation calculator that allows to conveniently and quick
-convert between true, magnetic and compass courses.
+A nautical course calculator for quickly and conveniently converting
+between true, magnetic, and compass courses.

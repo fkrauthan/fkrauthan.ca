@@ -8,6 +8,6 @@ technologies:
 ---
 
 Application for managing recipes, planning meals, building shopping
-lists and much much more!
+lists, and much more!
 
 > - Identified and fixed a bug that prevented all write API calls from succeeding

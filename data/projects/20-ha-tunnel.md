@@ -13,6 +13,6 @@ links:
   github: https://github.com/fkrauthan/ha-tunnel
 ---
 
-HA Tunnel (Home Assistant Tunnel) is a secure WebSocket tunnel to expose Home Assistant to Amazon Alexa and Google Assistant without
-requiring port forwarding or a public IP address. Fully written in Rust and Home Assistant addon compatible it runs very fast with
+HA Tunnel (Home Assistant Tunnel) is a secure WebSocket tunnel that exposes Home Assistant to Amazon Alexa and Google Assistant without
+requiring port forwarding or a public IP address. Written entirely in Rust and compatible as a Home Assistant add-on, it runs fast with
 minimal resources.

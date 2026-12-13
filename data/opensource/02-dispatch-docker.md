@@ -8,6 +8,6 @@ technologies:
 
 Official bootstrap for running your own Dispatch with Docker.
 
-> - Removed requirement to require postgresql client on host machine
+> - Removed the requirement for a PostgreSQL client on the host machine
 > - Cleaned up scripts to reduce redundant variables
-> - Removed not needed environment variables
+> - Removed unnecessary environment variables

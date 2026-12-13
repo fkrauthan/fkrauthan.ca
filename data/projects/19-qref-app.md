@@ -14,5 +14,5 @@ links:
 
 QRef (Quick Reference) is a modern Progressive Web App for browsing and searching reference databases from CSV files.
 Whether you're managing programming references, language vocabulary, technical glossaries, or any other categorized
-information, QRef provides a fast and intuitive interface to access your data. Build using Cursor and
+information, QRef provides a fast and intuitive interface to access your data. Built using Cursor and
 Claude Code as an experiment.

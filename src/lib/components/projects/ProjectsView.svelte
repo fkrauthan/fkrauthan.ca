@@ -35,16 +35,16 @@
 
   function getPageDescription(activeTechnology: string, technologies: BaseTechnology[]): string {
     if (!activeTechnology) {
-      return "An array of projects done by Florian Krauthan including the full range of development.";
+      return "A collection of personal projects by Florian Krauthan spanning the full development stack.";
     }
 
     if (activeTechnology === "active") {
-      return "An array of current projects done by Florian Krauthan including the full range of development.";
+      return "A collection of active personal projects by Florian Krauthan spanning the full development stack.";
     } else if (activeTechnology === "past") {
-      return "An array of past projects done by Florian Krauthan including the full range of development.";
+      return "A collection of past personal projects by Florian Krauthan spanning the full development stack.";
     } else {
       const technology = technologies.find(({ slug }) => slug === activeTechnology);
-      return `An array of projects written in ${technology!.name} developed from start to finish.`;
+      return `A collection of personal projects written in ${technology!.name}, developed from start to finish.`;
     }
   }
 
@@ -94,16 +94,15 @@
         class="quote my-6 border-l-4 border-gray-500 bg-gray-100 p-4 text-gray-600 italic dark:bg-zinc-800 dark:text-gray-300"
       >
         <p>
-          All projects listed below are hobby projects only. To see some of my freelance work please head over to{" "}
+          All projects listed below are hobby projects. To see some of my freelance work, please visit{" "}
           <a
             href="https://cogindo.net"
             target="_blank"
             rel="noopener noreferrer"
             class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-300"
           >
-            cogindo.net
-          </a>
-          .
+            cogindo.net</a
+          >.
         </p>
       </blockquote>
 

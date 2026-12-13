@@ -9,5 +9,5 @@ technologies:
   - iText
 ---
 
-A small android app school project that allows wine show owners to quickly
+A small Android app school project that allows wine shop owners to quickly
 and easily manage wine orders.

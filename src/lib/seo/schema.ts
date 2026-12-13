@@ -17,9 +17,9 @@ export const WEBSITE_ID = `${SITE_URL}/#website`;
 
 const LANG = "en-CA";
 const SITE_DESCRIPTION =
-  "Florian Krauthan, a Vancouver based software developer, who loves to eat, breathe and sleep technology to make the world a better place.";
-const HOME_DESCRIPTION = "Florian Krauthan, a Vancouver based software developer.";
-const ABOUT_DESCRIPTION = "Learn more about Florian Krauthan, including background, skills and interests.";
+  "Florian Krauthan, a Vancouver-based software developer who loves to eat, breathe, and sleep technology to make the world a better place.";
+const HOME_DESCRIPTION = "Florian Krauthan, a Vancouver-based software developer.";
+const ABOUT_DESCRIPTION = "Learn more about Florian Krauthan, including his background, skills, and interests.";
 
 /** Display labels for technology bases that double as schema programmingLanguage. */
 const LANGUAGE_LABELS: Record<string, string> = {
@@ -151,7 +151,7 @@ export function aboutMeGraph(position: CurrentPosition | null): Node {
       "@type": "ProfilePage",
       "@id": `${url}#webpage`,
       url,
-      name: "About me | Florian Krauthan",
+      name: "About Me | Florian Krauthan",
       description: ABOUT_DESCRIPTION,
       isPartOf: websiteRef(),
       mainEntity: personRef(),
@@ -161,7 +161,7 @@ export function aboutMeGraph(position: CurrentPosition | null): Node {
     personSchema(position),
     breadcrumbNode(`${url}#breadcrumb`, [
       { name: "Home", path: "/" },
-      { name: "About me", path: "/about-me" },
+      { name: "About Me", path: "/about-me" },
     ]),
   ]);
 }

@@ -44,8 +44,8 @@ export const PROFILE: ProfileBasics = {
 };
 
 export const SOCIAL_LINKS: SocialLink[] = [
-  { network: "GitHub", title: "Github", url: "https://github.com/fkrauthan" },
-  { network: "StackOverflow", title: "StackOverflow", url: "https://stackoverflow.com/users/1446262/fkrauthan" },
+  { network: "GitHub", title: "GitHub", url: "https://github.com/fkrauthan" },
+  { network: "StackOverflow", title: "Stack Overflow", url: "https://stackoverflow.com/users/1446262/fkrauthan" },
   { network: "LinkedIn", title: "LinkedIn", url: "https://www.linkedin.com/in/fkrauthan/" },
   { network: "Xing", title: "Xing", url: "https://www.xing.com/profile/Florian_Krauthan" },
   { network: "Mastodon", title: "@fkrauthan", url: "https://mastodon.cogindo.net/@fkrauthan" },
@@ -64,7 +64,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "React",
       "React Native",
       "Twitter Bootstrap",
-      "tailwindcss",
+      "Tailwind CSS",
       "Vite",
       "Webpack 4/5",
       "Node.js",
@@ -88,7 +88,7 @@ export const EDUCATION: Education[] = [
   },
   {
     degree: "IT Specialist for Application Development",
-    institution: "Vocational school for information technology Munich",
+    institution: "Vocational School for Information Technology, Munich",
     period: "2009 - 2012",
   },
 ];

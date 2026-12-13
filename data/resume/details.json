@@ -5,7 +5,7 @@
       "technologies": [
         "Google Gemini",
         "Cursor",
-        "Google AppScripts",
+        "Google Apps Script",
         "Python 3",
         "PostgreSQL",
         "Rust",
@@ -111,7 +111,7 @@
         "JUnit",
         "TestNG",
         "MySQL",
-        "Glassfish",
+        "GlassFish",
         "Android (Java)",
         "iOS (Objective-C)",
         "ReactJS",
@@ -131,7 +131,7 @@
         "JUnit",
         "TestNG",
         "MySQL",
-        "Glassfish",
+        "GlassFish",
         "Android (Java)",
         "iOS (Objective-C)",
         "ReactJS",
@@ -149,10 +149,10 @@
   "1&1 Internet AG": {
     "website": "https://unternehmen.1und1.de",
     "Junior Software Developer": {
-      "technologies": ["Java 6", "Apache Wicket", "Tomact", "Maven"]
+      "technologies": ["Java 6", "Apache Wicket", "Tomcat", "Maven"]
     },
     "Apprentice": {
-      "technologies": ["Java 6", "Spring 3", "Hibernate", "Apache Wicket", "Tomact", "Maven"]
+      "technologies": ["Java 6", "Spring 3", "Hibernate", "Apache Wicket", "Tomcat", "Maven"]
     }
   }
 }

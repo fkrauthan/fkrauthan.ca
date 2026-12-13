@@ -11,7 +11,6 @@ technologies:
   - Docker
 ---
 
-A small web tool to convert canadian NOTAM (notice to airman) to a KML network
-link feed so that it can be used inside Google Earth Pro for flight planning.
-This is a small side project to [notam.ca](https://notam.ca) and is used by
-an aviation service daily.
+A small web tool that converts Canadian NOTAMs (Notices to Airmen) into a KML
+network link feed for flight planning in Google Earth Pro. Built as a companion
+project to [notam.ca](https://notam.ca), it is used daily by an aviation service.

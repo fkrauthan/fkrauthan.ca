@@ -11,6 +11,6 @@ links:
   github: https://github.com/fkrauthan/CppWebMVC
 ---
 
-A prototype web MVC framework written in C++. It uses a custom C++ parser app
-to create reflection information that then can be used with an XML bean
+A prototype web MVC framework written in C++. It uses a custom C++ parser
+to generate reflection metadata, which can then be used with an XML bean
 configuration system to run a website.

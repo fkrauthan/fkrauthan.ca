@@ -13,6 +13,6 @@ links:
   github: https://github.com/fkrauthan/fkrauthan.ca
 ---
 
-This website build fully with SvelteKit. It uses my LinkedIn profile to auto
-generate large sections of the about me page as well as an easy way to
-manage projects.
+This website, built with SvelteKit. It uses my LinkedIn profile to
+auto-generate large sections of the About Me page and provides a simple
+way to manage projects.

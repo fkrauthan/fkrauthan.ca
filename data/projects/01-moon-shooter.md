@@ -9,5 +9,5 @@ technologies:
   - OpenAL
 ---
 
-Moon Shooter is a small clon ef the well-known game "Moorhuhn"
-but in space.
+Moon Shooter is a small clone of the well-known game "Moorhuhn",
+set in space.

@@ -2,7 +2,7 @@
 title: Practice Time
 development_start: "2023-07-20"
 in_active_development: yes
-technology_base: Javascript
+technology_base: JavaScript
 technologies:
   - SvelteKit
   - Flowbite
@@ -13,8 +13,7 @@ links:
   website: https://practice-time.com/
 ---
 
-A tool to help musicians keep track of their practice and get an overview of how often/well
-they practice. The app runs fully locally and leverages PWA (Progressive Web App) technics
-to allow it to be installable, run fully offline and stores all data inside the browser (no
-accounts required). And comes with a simple import/export feature to back up and migrate the
-locally stored DB.
+A tool to help musicians track their practice sessions and see how often and how well
+they practice. Built as a Progressive Web App (PWA), it is installable, works completely
+offline, and stores all data locally in the browser with no account required. It also
+includes a simple import/export feature to back up and migrate the local database.

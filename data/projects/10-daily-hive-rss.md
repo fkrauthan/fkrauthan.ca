@@ -2,10 +2,10 @@
 title: Daily Hive RSS
 development_start: "2016-07-24"
 in_active_development: yes
-technology_base: Javascript
+technology_base: JavaScript
 technologies:
-  - NodeJS
+  - Node.js
 ---
 
-A simple util that parses the Daily Hive website (a local Vancouver "news" page)
-and generates an RSS feed as during there re-design that function was removed.
+A simple utility that parses the Daily Hive website (a local Vancouver "news" site)
+and generates an RSS feed after the feature was removed during their redesign.

@@ -1,7 +1,7 @@
 ---
 title: brownieboy/react-bootstrap-slider
 link_github: https://github.com/brownieboy/react-bootstrap-slider
-technology_base: Javascript
+technology_base: JavaScript
 technologies:
   - Bootstrap
 ---

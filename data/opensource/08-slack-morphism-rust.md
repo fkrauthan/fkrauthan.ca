@@ -7,6 +7,6 @@ technologies:
   - Slack API
 ---
 
-A modern async client library for Rust, supports Slack Web / Events API/Socket Mode and Block Kit.
+A modern async client library for Rust supporting the Slack Web API, Events API, Socket Mode, and Block Kit.
 
-> - Added additional slack events
+> - Added additional Slack events
